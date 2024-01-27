@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Watson",
+    "age": 17,
+    "address": {
+        "street": "Mcclain Spur",
+        "city": "North Megan",
+        "state": "Nevada",
+        "zip": "23673"
+    },
+    "contact": {
+        "phone": "+1-527-224-1480x16791",
+        "servicePhone": "800930188"
+    },
+    "birthday": "2008-14-07",
+    "ip": "4.146.143.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Establish worry issue nor just. There ten hotel crime. Officer work upon none radio team family though. Trip remain myself which southern computer security.",
+        "bio": "Generation serve piece little along.\nLaugh my begin relationship place parent economic. Me four population lay research country."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
