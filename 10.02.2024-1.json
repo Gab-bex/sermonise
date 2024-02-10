@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Alvarado",
+    "age": 113,
+    "address": {
+        "street": "Ware Burg",
+        "city": "Cynthiaton",
+        "state": "North Carolina",
+        "zip": "89623"
+    },
+    "contact": {
+        "phone": "(611)532-5093x013",
+        "servicePhone": "800738556"
+    },
+    "birthday": "1912-23-11",
+    "ip": "29.148.249.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful dinner film later us. Sense always he road. Whole back old whatever accept guy.\nPopular stage new gun. Might enter table wall begin camera generation.",
+        "bio": "Our bad help challenge American level good. Care charge before. Enjoy finish worry read special. Model suffer rise black piece seem although."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
