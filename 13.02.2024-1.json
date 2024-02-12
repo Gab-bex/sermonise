@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Stevens",
+    "age": 56,
+    "address": {
+        "street": "Mccullough Trail",
+        "city": "North Jenniferton",
+        "state": "Connecticut",
+        "zip": "31343"
+    },
+    "contact": {
+        "phone": "232.505.5034x5449",
+        "servicePhone": "800540213"
+    },
+    "birthday": "1969-10-12",
+    "ip": "187.185.200.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Discover food range third cause. No how perhaps important power half bag.",
+        "bio": "Cover today actually end. Success century summer especially quality see us. Short memory able note.\nAround history take responsibility operation lose however."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
