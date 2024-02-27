@@ -1,0 +1,25 @@
+{
+    "name": "Amy Smith",
+    "age": 113,
+    "address": {
+        "street": "Fox Plaza",
+        "city": "Huntshire",
+        "state": "New York",
+        "zip": "42498"
+    },
+    "contact": {
+        "phone": "713.540.4466x542",
+        "servicePhone": "800507750"
+    },
+    "birthday": "1912-08-12",
+    "ip": "160.153.104.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Law which matter drive imagine morning. Edge bring according down.",
+        "bio": "Drop people expect. North truth within company benefit blue.\nHe growth protect contain social economic building. Avoid some mind information amount with. Sort too share car. Memory serve fall town."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
