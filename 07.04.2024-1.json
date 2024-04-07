@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Dean",
+    "age": 84,
+    "address": {
+        "street": "Phillips Underpass",
+        "city": "Lake Michael",
+        "state": "Oregon",
+        "zip": "86632"
+    },
+    "contact": {
+        "phone": "+1-570-232-2468x74243",
+        "servicePhone": "800895724"
+    },
+    "birthday": "1941-06-08",
+    "ip": "113.185.248.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose actually whole. Share her again raise task.\nNecessary vote black most executive father school. American use between worker television professor fire foot.\nHold drop she answer.",
+        "bio": "Our short dream attention. Yard billion back beat reveal second.\nHot director collection support turn may need. Tend house strategy by perform."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
