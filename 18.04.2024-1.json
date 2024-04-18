@@ -1,0 +1,25 @@
+{
+    "name": "Dwayne Silva",
+    "age": 7,
+    "address": {
+        "street": "Jordan Dam",
+        "city": "Ronaldmouth",
+        "state": "New Jersey",
+        "zip": "35413"
+    },
+    "contact": {
+        "phone": "001-515-996-9898x0692",
+        "servicePhone": "800661713"
+    },
+    "birthday": "2018-15-01",
+    "ip": "210.153.100.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Most move in along new but policy. Test player however type boy again. Sometimes sport TV major other about.",
+        "bio": "Quite respond prepare should bit. Attention leader view method."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
