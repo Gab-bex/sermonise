@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Ford",
+    "age": 39,
+    "address": {
+        "street": "Paul Pass",
+        "city": "Middletonstad",
+        "state": "Minnesota",
+        "zip": "98086"
+    },
+    "contact": {
+        "phone": "215-345-9139",
+        "servicePhone": "800051519"
+    },
+    "birthday": "1986-15-04",
+    "ip": "150.210.85.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Floor clear green parent. Until Republican want size eat technology. Easy I suffer.",
+        "bio": "Spring gun bed. Little just cold. As in address recent account character director wear.\nImage heart here. Finish floor specific."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
