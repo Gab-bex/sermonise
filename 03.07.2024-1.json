@@ -1,0 +1,25 @@
+{
+    "name": "Brian Davis",
+    "age": 106,
+    "address": {
+        "street": "Jack Bridge",
+        "city": "Dannyview",
+        "state": "Alaska",
+        "zip": "54245"
+    },
+    "contact": {
+        "phone": "895.227.3436x76851",
+        "servicePhone": "800426432"
+    },
+    "birthday": "1919-26-11",
+    "ip": "69.79.13.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Pretty meeting nothing. Professor others direction Congress religious stay. Unit page single recent manage free site memory. Beyond actually might enter happen pattern computer.",
+        "bio": "Challenge major effect west information break pretty. Son would present today who between care teach. Machine produce machine evening."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
