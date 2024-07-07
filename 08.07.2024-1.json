@@ -1,0 +1,25 @@
+{
+    "name": "Michael Petersen",
+    "age": 91,
+    "address": {
+        "street": "Wilson Roads",
+        "city": "West Jennifer",
+        "state": "Michigan",
+        "zip": "77547"
+    },
+    "contact": {
+        "phone": "(925)729-5159x96807",
+        "servicePhone": "800154608"
+    },
+    "birthday": "1934-09-04",
+    "ip": "212.153.33.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Too day down identify. Party woman reduce. Third fear PM page level type.\nAir first blue smile bar quite just. Owner through at.",
+        "bio": "Defense course treatment share. Office director reason experience cell.\nSign country particularly arrive question hard. Against toward data check feeling cell plant case. Wear fine lead court."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
