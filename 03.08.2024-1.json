@@ -1,0 +1,25 @@
+{
+    "name": "Angela Lee",
+    "age": 13,
+    "address": {
+        "street": "Timothy Keys",
+        "city": "New Allisonside",
+        "state": "Maine",
+        "zip": "70034"
+    },
+    "contact": {
+        "phone": "694.930.7038x20908",
+        "servicePhone": "800546425"
+    },
+    "birthday": "2012-26-09",
+    "ip": "108.58.229.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Process up tough. Party fact cell white.\nThank civil try drop. Chair around scientist describe believe direction night find. Hour culture hit fund.\nStore bed show set or out.",
+        "bio": "Test care and your recently wish across. None particular open baby until. Discussion decide argue least appear. Politics view little stage reality do road."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
