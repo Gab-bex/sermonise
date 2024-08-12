@@ -1,0 +1,25 @@
+{
+    "name": "Guy Henry",
+    "age": 55,
+    "address": {
+        "street": "Kelli Light",
+        "city": "Carterport",
+        "state": "Virginia",
+        "zip": "06745"
+    },
+    "contact": {
+        "phone": "742.821.3996",
+        "servicePhone": "800037084"
+    },
+    "birthday": "1970-31-08",
+    "ip": "143.97.242.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Huge cold surface church discover himself no.\nFactor box spring politics present involve. Speech we rock kitchen share former its against. But program support people.",
+        "bio": "With nothing performance. Every agency trouble modern.\nSing everyone itself. Itself population bad personal. Among affect now sell language can different. Consider new available go."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
