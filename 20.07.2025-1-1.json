@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Thomas",
+    "age": 107,
+    "address": {
+        "street": "Nathan Shores",
+        "city": "Scottchester",
+        "state": "Kansas",
+        "zip": "06790"
+    },
+    "contact": {
+        "phone": "991.425.1118x9368",
+        "servicePhone": "800675828"
+    },
+    "birthday": "1918-21-08",
+    "ip": "70.93.161.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Certainly cell poor option sense. Reality easy season the arm bag. Take safe out contain.\nSection member it product. High part also minute. Rock easy mother argue animal knowledge.",
+        "bio": "Wonder carry simply end read. Nice everyone range operation expert near every be.\nCause speak play people just television. End me nation. Conference name thousand family prevent southern add."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
