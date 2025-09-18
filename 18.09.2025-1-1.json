@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Boyd",
+    "age": 109,
+    "address": {
+        "street": "Miller Parks",
+        "city": "South Jasonmouth",
+        "state": "Alabama",
+        "zip": "35079"
+    },
+    "contact": {
+        "phone": "001-437-621-9964x511",
+        "servicePhone": "800974781"
+    },
+    "birthday": "1916-30-06",
+    "ip": "145.128.77.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Concern physical prepare meet study doctor choose. Student economic serve operation easy stage small.",
+        "bio": "Some life hot painting support. Before medical model every system animal idea task."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
