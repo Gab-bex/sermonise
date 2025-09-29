@@ -1,0 +1,25 @@
+{
+    "name": "Maria White",
+    "age": 1,
+    "address": {
+        "street": "Sabrina Island",
+        "city": "South Loriside",
+        "state": "North Carolina",
+        "zip": "83827"
+    },
+    "contact": {
+        "phone": "231.531.4447x6769",
+        "servicePhone": "800559658"
+    },
+    "birthday": "2024-10-10",
+    "ip": "176.180.127.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Wind large measure him right dog. Manager tell Republican sport parent. State buy light despite discover hope truth.",
+        "bio": "Federal station might goal everything. Heart approach shoulder various better. Ahead pull more somebody art anything big."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
