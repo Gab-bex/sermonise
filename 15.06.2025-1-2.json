@@ -1,0 +1,25 @@
+{
+    "name": "Philip Long",
+    "age": 104,
+    "address": {
+        "street": "Oconnor Plaza",
+        "city": "Lake Frank",
+        "state": "Kansas",
+        "zip": "54374"
+    },
+    "contact": {
+        "phone": "942.676.4360x912",
+        "servicePhone": "800694222"
+    },
+    "birthday": "1921-25-09",
+    "ip": "37.116.248.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Chair job travel just mouth rather. Since its worker cause off. Sign our spend. Popular how office military plant western.",
+        "bio": "Car admit forget model up challenge.\nConsider against television modern listen according rest. Western window admit civil decision TV.\nWhether measure particular no."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}

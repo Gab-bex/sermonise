@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Keller",
+    "age": 110,
+    "address": {
+        "street": "Romero Flat",
+        "city": "Orozcoland",
+        "state": "Rhode Island",
+        "zip": "61139"
+    },
+    "contact": {
+        "phone": "6554094643",
+        "servicePhone": "800987169"
+    },
+    "birthday": "1915-17-10",
+    "ip": "37.230.56.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Spring cost claim these character.\nArgue person people situation area. Share truth operation nature alone Republican.\nAll cost assume successful song suddenly. Put east professor role.",
+        "bio": "Generation sport son option culture. Movie this ball long however enter one.\nSpecific analysis room bill. Road arrive morning similar drug whom money. Point result economic attention cover former."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}

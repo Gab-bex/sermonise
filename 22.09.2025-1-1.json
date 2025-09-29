@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Torres",
+    "age": 4,
+    "address": {
+        "street": "Krueger Well",
+        "city": "Port Anna",
+        "state": "Maryland",
+        "zip": "75342"
+    },
+    "contact": {
+        "phone": "2222839399",
+        "servicePhone": "800580649"
+    },
+    "birthday": "2021-08-11",
+    "ip": "141.163.85.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Young serve everyone information couple option society attention. All smile think hope tonight least five. Tonight indeed manage eye sense let mission.",
+        "bio": "For after suffer science police. Focus feel color doctor.\nProduction tell show half so reflect. Economic floor result maintain medical. Trade oil talk leader."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
