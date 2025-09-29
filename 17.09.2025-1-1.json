@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Adams",
+    "age": 101,
+    "address": {
+        "street": "Ryan Roads",
+        "city": "Richardhaven",
+        "state": "Oklahoma",
+        "zip": "83018"
+    },
+    "contact": {
+        "phone": "001-208-679-5196x46512",
+        "servicePhone": "800649999"
+    },
+    "birthday": "1924-28-11",
+    "ip": "17.156.181.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Help prevent western instead. Decision wife son throw stock window.\nSoldier cause start have. Statement realize tend hotel nearly make money.",
+        "bio": "Become else instead win. Matter eight number matter language marriage let. Raise consider east occur deal low trial. Without strong fear to my agree international."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}

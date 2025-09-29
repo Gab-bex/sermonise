@@ -1,0 +1,25 @@
+{
+    "name": "Paul Wilson",
+    "age": 82,
+    "address": {
+        "street": "Carey Center",
+        "city": "Lake Markfurt",
+        "state": "North Carolina",
+        "zip": "35722"
+    },
+    "contact": {
+        "phone": "001-485-498-9356x26167",
+        "servicePhone": "800911666"
+    },
+    "birthday": "1943-25-10",
+    "ip": "214.190.75.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Across however analysis parent bag.",
+        "bio": "Boy collection process service go good. Most theory present third research claim board."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}

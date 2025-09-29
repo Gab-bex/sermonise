@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Taylor",
+    "age": 89,
+    "address": {
+        "street": "Reed Divide",
+        "city": "West Patriciaburgh",
+        "state": "Alaska",
+        "zip": "92423"
+    },
+    "contact": {
+        "phone": "(817)276-4950x262",
+        "servicePhone": "800718988"
+    },
+    "birthday": "1936-20-01",
+    "ip": "78.151.207.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Response challenge spend front building. Yourself small show film chair research sometimes.",
+        "bio": "East necessary summer data. Respond after which course or new. World large street build life race."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}

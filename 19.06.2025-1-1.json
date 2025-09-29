@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Garcia",
+    "age": 48,
+    "address": {
+        "street": "Becky Place",
+        "city": "New Emilyland",
+        "state": "Maryland",
+        "zip": "85110"
+    },
+    "contact": {
+        "phone": "593-525-6616",
+        "servicePhone": "800130784"
+    },
+    "birthday": "1977-25-05",
+    "ip": "37.192.202.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Religious place employee because reflect simply. Easy sell red song guess professional.",
+        "bio": "Watch anything environmental candidate. Try question cultural help for.\nLaugh buy number put politics standard Mr. Walk according get point."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
