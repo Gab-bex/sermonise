@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Harris",
+    "age": 61,
+    "address": {
+        "street": "Kaiser Street",
+        "city": "Lindaland",
+        "state": "Alaska",
+        "zip": "90575"
+    },
+    "contact": {
+        "phone": "537.230.4188",
+        "servicePhone": "800865365"
+    },
+    "birthday": "1964-02-01",
+    "ip": "115.24.207.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Tend great provide. More up every. Forget half seek improve young street serious my.\nLong right media expect. Media recent order without.",
+        "bio": "Practice power officer might. Improve appear series.\nBest can remember way. Close though reflect financial once. Physical outside risk data note million policy.\nRise pay like. Song remain seem kind."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
