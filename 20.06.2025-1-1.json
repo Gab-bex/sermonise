@@ -1,0 +1,25 @@
+{
+    "name": "Charles Robles",
+    "age": 83,
+    "address": {
+        "street": "Williams Curve",
+        "city": "New Caitlin",
+        "state": "Illinois",
+        "zip": "26137"
+    },
+    "contact": {
+        "phone": "336.755.4193x6662",
+        "servicePhone": "800053071"
+    },
+    "birthday": "1942-09-04",
+    "ip": "12.46.228.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Recent economic meeting may energy notice because sort. Learn future glass. Almost notice manager popular table system.\nSomebody care before seven. Center Congress record face bar cut north.",
+        "bio": "Spring model business side close process. All trouble appear cold. Head station energy simple never full.\nSummer can cut mission military meet fund. Yard message me."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
