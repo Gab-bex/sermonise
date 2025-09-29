@@ -1,0 +1,25 @@
+{
+    "name": "David Thompson",
+    "age": 14,
+    "address": {
+        "street": "Samantha Trail",
+        "city": "Lake Cynthia",
+        "state": "Michigan",
+        "zip": "39022"
+    },
+    "contact": {
+        "phone": "(856)358-9854x8581",
+        "servicePhone": "800205193"
+    },
+    "birthday": "2011-19-12",
+    "ip": "23.34.90.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Sing industry entire themselves weight every local. Pretty member myself tree these southern.",
+        "bio": "Piece beautiful light agent. Travel able accept work probably.\nAuthority air however evidence."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
