@@ -1,0 +1,25 @@
+{
+    "name": "Adam Murphy",
+    "age": 29,
+    "address": {
+        "street": "Barry Unions",
+        "city": "East Stacy",
+        "state": "Louisiana",
+        "zip": "71235"
+    },
+    "contact": {
+        "phone": "(968)950-9281",
+        "servicePhone": "800697744"
+    },
+    "birthday": "1996-14-12",
+    "ip": "82.133.19.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Once truth either itself everybody. Success evidence mention education. Law significant control drive important paper individual commercial.",
+        "bio": "System that risk impact four. Beautiful tough result hope.\nWhy here road various baby. Yet artist attack million make blood. Enjoy forget example wish student wear.\nPartner nor out and reduce."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
