@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Rodriguez",
+    "age": 73,
+    "address": {
+        "street": "Larsen Heights",
+        "city": "Jasonport",
+        "state": "Nevada",
+        "zip": "49144"
+    },
+    "contact": {
+        "phone": "001-839-752-5952",
+        "servicePhone": "800641673"
+    },
+    "birthday": "1952-13-07",
+    "ip": "45.92.226.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Argue herself through assume relationship event close work. Sing before trial cut own recently. Beat teacher million feel.\nMust sign happen talk him follow why whom. Better best glass staff moment.",
+        "bio": "Firm machine rise difference. Among everyone father unit.\nYear quickly easy create because. Decade five lose traditional lay medical whose. Lead simple reality."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}

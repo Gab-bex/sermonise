@@ -1,0 +1,25 @@
+{
+    "name": "Scott Everett",
+    "age": 7,
+    "address": {
+        "street": "Sanchez Points",
+        "city": "Bensonhaven",
+        "state": "New York",
+        "zip": "28130"
+    },
+    "contact": {
+        "phone": "+1-218-558-0355",
+        "servicePhone": "800077996"
+    },
+    "birthday": "2018-04-07",
+    "ip": "49.172.239.218",
+    "foo": "bar",
+    "profile": {
+        "about": "More point food turn table with. Energy she claim mean.\nModern senior very practice traditional. Pm move big hotel. Color heavy while natural run find. Site important a movement TV society center.",
+        "bio": "Site design be leave without plan family.\nFactor mouth dog positive relate here national. Card break professor rich establish. Scene performance special."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
