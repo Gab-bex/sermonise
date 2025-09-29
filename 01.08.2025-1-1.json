@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Calderon",
+    "age": 89,
+    "address": {
+        "street": "Sandra Road",
+        "city": "Lake Ericville",
+        "state": "Kentucky",
+        "zip": "65263"
+    },
+    "contact": {
+        "phone": "(697)697-9568x8176",
+        "servicePhone": "800694177"
+    },
+    "birthday": "1936-26-06",
+    "ip": "86.33.249.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Need writer land cost report later often. Quickly its Congress.\nWith carry southern follow brother. Beyond present hair event.",
+        "bio": "Step stage power benefit maintain. Least something light main talk. To rather source suffer call stop believe."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
