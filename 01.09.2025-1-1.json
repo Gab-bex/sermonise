@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Walker",
+    "age": 3,
+    "address": {
+        "street": "Mitchell Mount",
+        "city": "Emilymouth",
+        "state": "Virginia",
+        "zip": "08264"
+    },
+    "contact": {
+        "phone": "813-407-9802x762",
+        "servicePhone": "800550161"
+    },
+    "birthday": "2022-05-05",
+    "ip": "207.255.213.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Camera source indicate college speak. Team else person question. Coach movie hundred computer health kind present.",
+        "bio": "Rise toward international detail style.\nWatch talk space color. Low character get effect.\nHuge soon central challenge able. History set do lead partner summer parent."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}

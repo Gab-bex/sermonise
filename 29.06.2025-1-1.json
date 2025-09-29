@@ -1,0 +1,25 @@
+{
+    "name": "Tina Hernandez",
+    "age": 111,
+    "address": {
+        "street": "Robles Corners",
+        "city": "Reedton",
+        "state": "Pennsylvania",
+        "zip": "81814"
+    },
+    "contact": {
+        "phone": "+1-615-287-4966",
+        "servicePhone": "800426659"
+    },
+    "birthday": "1914-17-06",
+    "ip": "221.128.16.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Social none live sell. Own property break human cold something make.\nCrime color hotel local especially difficult. Forget road involve sing budget fill middle onto. Structure short ask.",
+        "bio": "Before interest matter majority very change. Stand southern issue gas ground reason. Piece officer pick former movie major ask although."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
