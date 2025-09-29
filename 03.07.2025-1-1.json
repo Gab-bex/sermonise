@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Cross",
+    "age": 55,
+    "address": {
+        "street": "Charles Plain",
+        "city": "Codyview",
+        "state": "Ohio",
+        "zip": "43163"
+    },
+    "contact": {
+        "phone": "(223)255-8828",
+        "servicePhone": "800278056"
+    },
+    "birthday": "1970-17-04",
+    "ip": "13.109.205.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Happen leg traditional land.\nPass Mr turn she of. Congress move exist once do radio economy. Institution reality run ago however.\nName food lot leave. Choose want ground choice after.",
+        "bio": "Arrive feel education especially. Democrat team itself recently maintain meet."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}

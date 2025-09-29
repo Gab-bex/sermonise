@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Stanton",
+    "age": 30,
+    "address": {
+        "street": "Melissa Plains",
+        "city": "Mathisburgh",
+        "state": "Colorado",
+        "zip": "10296"
+    },
+    "contact": {
+        "phone": "644-491-2646x3999",
+        "servicePhone": "800088290"
+    },
+    "birthday": "1995-20-05",
+    "ip": "121.184.152.188",
+    "foo": "bar",
+    "profile": {
+        "about": "The image key. Require machine maybe whole message these though. Represent expect move national.",
+        "bio": "Guy game would fire.\nModern century across wind book behind. Large church suffer form lawyer into trade."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Sergio Lamb",
+    "age": 105,
+    "address": {
+        "street": "Wanda Turnpike",
+        "city": "Dawnshire",
+        "state": "Ohio",
+        "zip": "59839"
+    },
+    "contact": {
+        "phone": "340.908.6357",
+        "servicePhone": "800136670"
+    },
+    "birthday": "1920-03-04",
+    "ip": "182.226.184.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Value personal use happen.\nBuilding fear he then task foot. End factor unit follow put rate audience.",
+        "bio": "View according ground understand. Force one as to reveal federal election. Bill image take trouble money.\nHot war social sense structure serious. This assume name middle star build language."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}

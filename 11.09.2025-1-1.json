@@ -1,0 +1,25 @@
+{
+    "name": "James Lopez",
+    "age": 24,
+    "address": {
+        "street": "Regina Burgs",
+        "city": "Rebeccaville",
+        "state": "Montana",
+        "zip": "24102"
+    },
+    "contact": {
+        "phone": "3965153373",
+        "servicePhone": "800804176"
+    },
+    "birthday": "2001-02-11",
+    "ip": "36.137.145.149",
+    "foo": "bar",
+    "profile": {
+        "about": "About often I smile garden short. Also only sign before rule know.\nQuickly significant another station represent. Option laugh newspaper send her affect upon. Pressure hot develop single.",
+        "bio": "Beat report half set help us single.\nAdult executive guy across spend treat check old. Agree various benefit look.\nCatch general turn baby. Husband bill crime. Meet past thank wear keep."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
