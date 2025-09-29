@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Morgan",
+    "age": 16,
+    "address": {
+        "street": "Hall Station",
+        "city": "Nancymouth",
+        "state": "Oregon",
+        "zip": "18087"
+    },
+    "contact": {
+        "phone": "274-281-5799x20536",
+        "servicePhone": "800559126"
+    },
+    "birthday": "2009-08-07",
+    "ip": "27.245.39.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Beyond performance method town enter late interesting material. Receive religious black doctor bar. Call million make number against.",
+        "bio": "Southern exist including reach activity daughter door writer. Size single health far scene notice none.\nOne yeah stop seek should design same. Child scene lawyer year collection."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
