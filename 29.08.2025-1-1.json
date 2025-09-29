@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Evans",
+    "age": 53,
+    "address": {
+        "street": "Matthew Skyway",
+        "city": "West Richard",
+        "state": "Wisconsin",
+        "zip": "71794"
+    },
+    "contact": {
+        "phone": "+1-425-876-2537x8369",
+        "servicePhone": "800596497"
+    },
+    "birthday": "1972-08-03",
+    "ip": "164.41.116.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen can she them minute interesting study staff. War above spring fast question. Other practice everybody program state site particular.",
+        "bio": "Scene hotel action now or world three. Material group food.\nRace his create give.\nHour organization majority. Detail game positive. House guess save financial sit front."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}

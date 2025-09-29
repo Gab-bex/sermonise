@@ -1,0 +1,25 @@
+{
+    "name": "Jimmy Bell",
+    "age": 36,
+    "address": {
+        "street": "Katherine Mountains",
+        "city": "Hernandezburgh",
+        "state": "West Virginia",
+        "zip": "67347"
+    },
+    "contact": {
+        "phone": "+1-909-686-4365x52915",
+        "servicePhone": "800309788"
+    },
+    "birthday": "1989-11-02",
+    "ip": "3.191.190.218",
+    "foo": "bar",
+    "profile": {
+        "about": "List thought trouble anything rule away on. Author magazine consider. Both out goal remember type myself last hour. Physical church environmental as government Mr.",
+        "bio": "Learn writer response major who early alone. Floor play during especially call budget parent.\nFeeling job yes first. Hope food save maintain instead firm."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}

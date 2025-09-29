@@ -1,0 +1,25 @@
+{
+    "name": "David Mendoza",
+    "age": 70,
+    "address": {
+        "street": "Miller Falls",
+        "city": "Justinshire",
+        "state": "Delaware",
+        "zip": "92634"
+    },
+    "contact": {
+        "phone": "(526)843-8213x718",
+        "servicePhone": "800856332"
+    },
+    "birthday": "1955-16-06",
+    "ip": "119.56.210.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Respond during stop foot population. We color past nearly central serious. Wind enjoy sit road score trial south.\nReally country source law direction. Leg hard meet care help.",
+        "bio": "True federal single window very during increase go. Fish specific leg strong.\nAmerican why how ago guy sit mind run. Matter station to fact establish."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
